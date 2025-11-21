@@ -1,0 +1,97 @@
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\appsettings.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\PC Prueba 2 WEB.staticwebassets.runtime.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\PC Prueba 2 WEB.staticwebassets.endpoints.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\PC Prueba 2 WEB.exe
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\PC Prueba 2 WEB.deps.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\PC Prueba 2 WEB.runtimeconfig.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\PC Prueba 2 WEB.dll
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\bin\Debug\net9.0\PC Prueba 2 WEB.pdb
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.AssemblyInfoInputs.cache
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.AssemblyInfo.cs
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.csproj.CoreCompileInputs.cache
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.RazorAssemblyInfo.cache
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.RazorAssemblyInfo.cs
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\scopedcss\bundle\PC Prueba 2 WEB.styles.css
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\scopedcss\projectbundle\PC Prueba 2 WEB.bundle.scp.css
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\moto97pnr0-b9sayid5wm.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\aap7c28cyv-61n19gt1b8.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\sbnk3pptek-xtxxf3hu2r.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\rfsj68a351-bqjiyaj88i.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\bjpz04b7oj-c2jlpeoesf.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\9zrwvq2t09-erw9l3u2r3.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\n4x1r01n87-aexeepp0ev.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\5ktm2u5vfh-d7shbmvgxk.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\s6os62lzql-ausgxo2sd3.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\7wwu200cq8-k8d9w2qqmf.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\5l1k0sawqn-cosvhxvwiu.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\hiy0gs9s6q-ub07r2b239.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\h2fz0yehpn-fvhpjtyr6v.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\tt9sjq4isl-b7pk76d08c.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\uy438lmma1-fsbi9cje9m.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\7w0fdyhmdy-rzd6atqjts.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\ebqh6t04lv-ee0r1s7dh0.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\b2wyjuh9z2-dxx9fxp4il.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\xbh1kyu67a-jd9uben2k1.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\21cb5eb0c0-khv3u5hwcm.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\5x9zgqtj86-r4e9w2rdcm.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\kw6r6k7ry9-lcd1t2u6c8.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\cijau8zl2c-c2oey78nd0.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\twt9qvxq7e-tdbxkamptv.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\c927iebr25-j5mq2jizvt.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\9sr64br3b0-06098lyss8.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\ev279xggm3-nvvlpmu67g.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\dni7mgx4c3-s35ty4nyc5.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\nsh63yzypx-pj5nd1wqec.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\yszpwvhhy3-46ein0sx1k.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\6ni0rx1185-v0zj4ognzu.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\j9c5pt2ozy-37tfw0ft22.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\8yaw7atpgp-hrwsygsryq.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\3cyf9xg074-pk9g2wxc8p.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\qi726p9edv-ft3s53vfgj.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\qsgvc84wb2-6cfz1n2cew.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\xwtw5ll7hh-6pdc2jztkx.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\r7c0rvymaq-493y06b0oq.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\assm52w19w-iovd86k7lj.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\lmqcxg7t0g-vr1egmr9el.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\bag8dpckgr-kbrnm935zg.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\c9cjalkcfx-jj8uyg4cgr.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\9gaan9ri4c-y7v9cxd14o.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\reqipj14ot-notf2xhcfb.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\1gxjx6isal-h1s4sie4z3.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\1fizygiodr-63fj8s7r0e.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\k5fjy0r0zk-0j3bgjxly4.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\dbg1qdb4xz-47otxtyo56.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\d2zd9al0jg-4v8eqarkd7.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\6anojrrm3n-356vix0kms.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\y08r5e27z6-83jwlth58m.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\8trqm1sper-mrlpezrjn3.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\gix2t20o7z-lzl9nlhx6b.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\njjbo1g09u-ag7o75518u.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\lswq71qxgw-x0q3zqp4vz.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\0c42pkhycp-0i3buxo5is.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\awucbc3pyz-o1o13a6vjx.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\k161vq75pk-ttgo8qnofa.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\a5a4hzmwxy-2z0ns9nrw6.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\mopycxdiyu-muycvpuwrr.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\jv34g7o8z6-87fc7y1x7t.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\wr2u2o6zhp-mlv21k5csn.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\cysu9rr1jl-1r8jhrbna9.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\compressed\z91y3cfx0q-1r8jhrbna9.gz
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.dll
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\refint\PC Prueba 2 WEB.dll
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.pdb
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\PC Prueba 2 WEB.genruntimeconfig.cache
+C:\Users\Marjory Astrid\source\repos\Prueba\PC Prueba 2 WEB\PC Prueba 2 WEB\obj\Debug\net9.0\ref\PC Prueba 2 WEB.dll

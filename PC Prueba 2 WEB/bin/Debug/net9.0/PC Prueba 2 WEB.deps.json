@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "PC Prueba 2 WEB/1.0.0": {
+        "runtime": {
+          "PC Prueba 2 WEB.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PC Prueba 2 WEB/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

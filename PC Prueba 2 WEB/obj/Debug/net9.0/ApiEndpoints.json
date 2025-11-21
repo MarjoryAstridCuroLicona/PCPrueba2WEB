@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "PC_Prueba_2_WEB.Controllers.MonedasController",
+    "Method": "Convert",
+    "RelativePath": "api/Monedas/Convert",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "amount",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "from",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "to",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PC_Prueba_2_WEB.Controllers.MonedasController",
+    "Method": "GetCurrencies",
+    "RelativePath": "api/Monedas/Currencies",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

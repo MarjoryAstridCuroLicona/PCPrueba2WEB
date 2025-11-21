@@ -1,0 +1,126 @@
+
+@page "/conversor"
+@model PC_Prueba_2_WEB.Pages.ConversorModel
+@{
+    ViewData["Title"] = "Conversor de Monedas";
+}
+
+<style>
+    /* Estilos para mejorar la apariencia del conversor */
+    .converter-container {
+        max-width: 600px;
+        margin: 2rem auto;
+        padding: 2rem;
+        background-color: #f8f9fa;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    .converter-header {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    .form-row {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    .form-group-flex {
+        flex: 1;
+    }
+    #swap-button {
+        margin-top: 20px; /* Alinea el botón con los campos */
+    }
+    .result-box {
+        margin-top: 2rem;
+        padding: 1.5rem;
+        background-color: #e9ecef;
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        text-align: center;
+        font-size: 1.25rem;
+        font-weight: 500;
+    }
+    .error-message {
+        font-weight: bold;
+        color: #dc3545; /* Rojo de Bootstrap para errores */
+    }
+</style>
+
+<div class="converter-container">
+    <div class="converter-header">
+        <h2>Conversión de Monedas</h2>
+        <p>Use la API de tipo de cambio real para convertir montos.</p>
+    </div>
+
+    <form method="post">
+        <div class="mb-3">
+            <label for="monto" class="form-label">Monto a convertir</label>
+            <input asp-for="Monto" type="number" class="form-control" id="monto" step="0.01" placeholder="100.00"/>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group-flex">
+                <label for="moneda-origen" class="form-label">Desde</label>
+                <select asp-for="MonedaOrigen" class="form-select" id="moneda-origen">
+                    <option value="">Seleccione...</option>
+                    @foreach (var moneda in Model.MonedasDisponibles.OrderBy(m => m.Value))
+                    {
+                        <option value="@moneda.Key">@moneda.Value (@moneda.Key)</option>
+                    }
+                </select>
+            </div>
+
+            <div>
+                <button type="button" id="swap-button" class="btn btn-secondary">&#x21C6;</button>
+            </div>
+
+            <div class="form-group-flex">
+                <label for="moneda-destino" class="form-label">Hacia</label>
+                <select asp-for="MonedaDestino" class="form-select" id="moneda-destino">
+                     <option value="">Seleccione...</option>
+                    @foreach (var moneda in Model.MonedasDisponibles.OrderBy(m => m.Value))
+                    {
+                        <option value="@moneda.Key">@moneda.Value (@moneda.Key)</option>
+                    }
+                </select>
+            </div>
+        </div>
+
+        <div class="d-grid">
+            <button type="submit" class="btn btn-primary btn-lg">Convertir</button>
+        </div>
+    </form>
+
+    @if (!string.IsNullOrEmpty(Model.ResultadoConversion) || !string.IsNullOrEmpty(Model.MensajeError))
+    {
+        <div class="result-box">
+            @if (!string.IsNullOrEmpty(Model.ResultadoConversion))
+            {
+                <span>@Model.ResultadoConversion</span>
+            }
+            @if (!string.IsNullOrEmpty(Model.MensajeError))
+            {
+                <span class="error-message">@Model.MensajeError</span>
+            }
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        // Lógica para el botón de intercambiar monedas
+        document.getElementById('swap-button').addEventListener('click', function() {
+            const fromSelect = document.getElementById('moneda-origen');
+            const toSelect = document.getElementById('moneda-destino');
+
+            // Guarda los valores seleccionados
+            const fromValue = fromSelect.value;
+            const toValue = toSelect.value;
+
+            // Intercambia los valores
+            fromSelect.value = toValue;
+            toSelect.value = fromValue;
+        });
+    </script>
+}
